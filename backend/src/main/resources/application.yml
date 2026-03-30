@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/time_tracking
+  application:
+    name: time-tracking-backend
+
+server:
+  port: 8080
